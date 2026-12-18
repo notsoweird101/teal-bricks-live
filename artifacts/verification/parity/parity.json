@@ -1,0 +1,79 @@
+{
+  "size": 1024,
+  "url": "http://127.0.0.1:5312/",
+  "date": "2026-12-18T06:00:40.622Z",
+  "cases": [
+    {
+      "name": "default-basket-weave",
+      "variant": "basket-weave",
+      "overrides": [],
+      "browserSeconds": 2.083,
+      "materialMakerSeconds": 10.46,
+      "maps": {
+        "albedo": {
+          "meanAbs": 0.529398963727008,
+          "maxAbs": 1.000007539987564,
+          "overThreshold": 0
+        },
+        "normal": {
+          "meanAbs": 0.550340984357609,
+          "maxAbs": 1.000007539987564,
+          "overThreshold": 0
+        }
+      }
+    },
+    {
+      "name": "edited-running-bond",
+      "variant": "running-bond",
+      "overrides": [
+        "rows",
+        "columns",
+        "mortar",
+        "hue",
+        "saturation",
+        "normalStrength",
+        "warp",
+        "brickSeed",
+        "noiseSeed",
+        "brickColours"
+      ],
+      "browserSeconds": 2.156,
+      "materialMakerSeconds": 12.305,
+      "maps": {
+        "albedo": {
+          "meanAbs": 0.5322621888029566,
+          "maxAbs": 1.000007539987564,
+          "overThreshold": 0
+        },
+        "normal": {
+          "meanAbs": 0.5487124096829232,
+          "maxAbs": 1.000007539987564,
+          "overThreshold": 0
+        }
+      }
+    },
+    {
+      "name": "uneven-stones",
+      "variant": "uneven",
+      "overrides": [
+        "voronoiScale",
+        "voronoiSeed",
+        "heightNoise"
+      ],
+      "browserSeconds": 2.164,
+      "materialMakerSeconds": 15.488,
+      "maps": {
+        "albedo": {
+          "meanAbs": 0.5354913335457034,
+          "maxAbs": 1.000007539987564,
+          "overThreshold": 0
+        },
+        "normal": {
+          "meanAbs": 0.549504908467402,
+          "maxAbs": 1.000007539987564,
+          "overThreshold": 0
+        }
+      }
+    }
+  ]
+}

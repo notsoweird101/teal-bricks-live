@@ -1,0 +1,35 @@
+{
+  "name": "teal-bricks-live",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Real-time Material Maker material studio: the teal bricks graph runs live in WebGL2, with a local bridge that re-exports and bakes through the Material Maker CLI.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "bridge": "node bridge/server.mjs",
+    "live": "vite build && node bridge/server.mjs",
+    "mm:export": "node scripts/export-shaders.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "test:bridge": "playwright test --config playwright.bridge.config.ts"
+  },
+  "dependencies": {
+    "fflate": "0.8.4",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.64.1",
+    "@types/node": "^24.0.0",
+    "@types/three": "0.187.0",
+    "typescript": "5.9.3",
+    "vite": "7.3.7",
+    "vitest": "4.1.12"
+  }
+}

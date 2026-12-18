@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.tmp/
+test-results/
+playwright-report/
+*.mmcr
+.DS_Store
+# full-size parity images are large; parity.json and docs/parity.png are kept
+artifacts/verification/parity/*/

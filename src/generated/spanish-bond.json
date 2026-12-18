@@ -1,0 +1,915 @@
+{
+ "material": "teal_bricks",
+ "variant": {
+  "index": 4,
+  "id": "spanish-bond",
+  "label": "Spanish bond"
+ },
+ "generatedBy": "Material Maker 1.8 via the \"Web/WebGL2 Live\" export target",
+ "connected": {
+  "albedo": true,
+  "metallic": true,
+  "roughness": true,
+  "emission": false,
+  "normal": true,
+  "ao": true,
+  "depth": true,
+  "opacity": false
+ },
+ "materialParams": {
+  "albedo_color": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "metallic": [
+   1
+  ],
+  "roughness": [
+   1
+  ],
+  "emission_energy": [
+   1
+  ],
+  "normal": [
+   1
+  ],
+  "ao": [
+   1
+  ],
+  "depth_scale": [
+   0
+  ],
+  "size": [
+   11
+  ]
+ },
+ "uniforms": [
+  {
+   "name": "p_o146683201738_albedo_color",
+   "type": "vec4",
+   "length": null,
+   "default": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "name": "p_o146683201738_metallic",
+   "type": "float",
+   "length": null,
+   "default": [
+    1
+   ]
+  },
+  {
+   "name": "p_o146683201738_roughness",
+   "type": "float",
+   "length": null,
+   "default": [
+    1
+   ]
+  },
+  {
+   "name": "p_o146683201738_emission_energy",
+   "type": "float",
+   "length": null,
+   "default": [
+    1
+   ]
+  },
+  {
+   "name": "p_o146683201738_normal",
+   "type": "float",
+   "length": null,
+   "default": [
+    1
+   ]
+  },
+  {
+   "name": "p_o146683201738_ao",
+   "type": "float",
+   "length": null,
+   "default": [
+    1
+   ]
+  },
+  {
+   "name": "p_o146683201738_depth_scale",
+   "type": "float",
+   "length": null,
+   "default": [
+    0
+   ]
+  },
+  {
+   "name": "p_o146683201738_sss",
+   "type": "float",
+   "length": null,
+   "default": [
+    0
+   ]
+  },
+  {
+   "name": "p_o146716756171_amount",
+   "type": "float",
+   "length": null,
+   "default": [
+    1
+   ]
+  },
+  {
+   "name": "p_o146733533389_gradient_pos",
+   "type": "float",
+   "length": 2,
+   "default": [
+    0,
+    0.100000001
+   ]
+  },
+  {
+   "name": "p_o146733533389_gradient_col",
+   "type": "vec4",
+   "length": 2,
+   "default": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "name": "p_o147991824614_amount",
+   "type": "float",
+   "length": null,
+   "default": [
+    0.04
+   ]
+  },
+  {
+   "name": "p_o147991824614_eps",
+   "type": "float",
+   "length": null,
+   "default": [
+    0.045
+   ]
+  },
+  {
+   "name": "seed_o147975047399",
+   "type": "float",
+   "length": null,
+   "default": [
+    58126
+   ]
+  },
+  {
+   "name": "p_o147975047399_scale_x",
+   "type": "float",
+   "length": null,
+   "default": [
+    4
+   ]
+  },
+  {
+   "name": "p_o147975047399_scale_y",
+   "type": "float",
+   "length": null,
+   "default": [
+    4
+   ]
+  },
+  {
+   "name": "p_o147975047399_iterations",
+   "type": "float",
+   "length": null,
+   "default": [
+    6
+   ]
+  },
+  {
+   "name": "p_o147975047399_persistence",
+   "type": "float",
+   "length": null,
+   "default": [
+    0.85
+   ]
+  },
+  {
+   "name": "seed_o148327368947",
+   "type": "float",
+   "length": null,
+   "default": [
+    79763
+   ]
+  },
+  {
+   "name": "p_o148327368947_repeat",
+   "type": "float",
+   "length": null,
+   "default": [
+    3
+   ]
+  },
+  {
+   "name": "p_o148327368947_rows",
+   "type": "float",
+   "length": null,
+   "default": [
+    2
+   ]
+  },
+  {
+   "name": "p_o148327368947_columns",
+   "type": "float",
+   "length": null,
+   "default": [
+    2
+   ]
+  },
+  {
+   "name": "p_o148327368947_row_offset",
+   "type": "float",
+   "length": null,
+   "default": [
+    0.5
+   ]
+  },
+  {
+   "name": "p_o148327368947_mortar",
+   "type": "float",
+   "length": null,
+   "default": [
+    0.05
+   ]
+  },
+  {
+   "name": "p_o148327368947_bevel",
+   "type": "float",
+   "length": null,
+   "default": [
+    0.2
+   ]
+  },
+  {
+   "name": "p_o148327368947_round",
+   "type": "float",
+   "length": null,
+   "default": [
+    0
+   ]
+  },
+  {
+   "name": "p_o148327368947_corner",
+   "type": "float",
+   "length": null,
+   "default": [
+    0
+   ]
+  },
+  {
+   "name": "p_o146465097926_gradient_pos",
+   "type": "float",
+   "length": 2,
+   "default": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "p_o146465097926_gradient_col",
+   "type": "vec4",
+   "length": 2,
+   "default": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "name": "p_o148058933485_hue",
+   "type": "float",
+   "length": null,
+   "default": [
+    0
+   ]
+  },
+  {
+   "name": "p_o148058933485_saturation",
+   "type": "float",
+   "length": null,
+   "default": [
+    1
+   ]
+  },
+  {
+   "name": "p_o148058933485_value",
+   "type": "float",
+   "length": null,
+   "default": [
+    1
+   ]
+  },
+  {
+   "name": "p_o147673057505_gradient_pos",
+   "type": "float",
+   "length": 6,
+   "default": [
+    0,
+    0.200000003,
+    0.345454991,
+    0.545454979,
+    0.745455027,
+    1
+   ]
+  },
+  {
+   "name": "p_o147673057505_gradient_col",
+   "type": "vec4",
+   "length": 6,
+   "default": [
+    0.02,
+    0.200000003,
+    0.209999993,
+    1,
+    0.059999999,
+    0.469999999,
+    0.460000008,
+    1,
+    0.015,
+    0.180000007,
+    0.200000003,
+    1,
+    0.109999999,
+    0.560000002,
+    0.529999971,
+    1,
+    0.129999995,
+    0.25,
+    0.25,
+    1,
+    0.059999999,
+    0.469999999,
+    0.460000008,
+    1
+   ]
+  },
+  {
+   "name": "p_o147958270181_amount",
+   "type": "float",
+   "length": null,
+   "default": [
+    0.5
+   ]
+  },
+  {
+   "name": "p_o146951637201_color",
+   "type": "vec4",
+   "length": null,
+   "default": [
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "name": "p_o146968414419_gradient_pos",
+   "type": "float",
+   "length": 2,
+   "default": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "p_o146968414419_gradient_col",
+   "type": "vec4",
+   "length": 2,
+   "default": [
+    1,
+    1,
+    1,
+    1,
+    0.703125,
+    0.703125,
+    0.703125,
+    1
+   ]
+  },
+  {
+   "name": "p_o148931348736_amount",
+   "type": "float",
+   "length": null,
+   "default": [
+    1.02
+   ]
+  },
+  {
+   "name": "p_o146699978956_amount",
+   "type": "float",
+   "length": null,
+   "default": [
+    0.551223
+   ]
+  },
+  {
+   "name": "p_o147404622042_gradient_pos",
+   "type": "float",
+   "length": 2,
+   "default": [
+    0.145455003,
+    0.536364019
+   ]
+  },
+  {
+   "name": "p_o147404622042_gradient_col",
+   "type": "vec4",
+   "length": 2,
+   "default": [
+    0.838541985,
+    0.838541985,
+    0.838541985,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "name": "p_o147186518230_gradient_pos",
+   "type": "float",
+   "length": 2,
+   "default": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "p_o147186518230_gradient_col",
+   "type": "vec4",
+   "length": 2,
+   "default": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1
+   ]
+  }
+ ],
+ "controls": [
+  {
+   "id": "rows",
+   "group": "layout",
+   "label": "Rows",
+   "kind": "float",
+   "node": "graph/Bricks",
+   "param": "rows",
+   "min": 1,
+   "max": 16,
+   "step": 1,
+   "optional": true,
+   "uniforms": [
+    "p_o148327368947_rows"
+   ],
+   "default": 2
+  },
+  {
+   "id": "columns",
+   "group": "layout",
+   "label": "Columns",
+   "kind": "float",
+   "node": "graph/Bricks",
+   "param": "columns",
+   "min": 1,
+   "max": 16,
+   "step": 1,
+   "optional": true,
+   "uniforms": [
+    "p_o148327368947_columns"
+   ],
+   "default": 2
+  },
+  {
+   "id": "repeat",
+   "group": "layout",
+   "label": "Repeat",
+   "kind": "float",
+   "node": "graph/Bricks",
+   "param": "repeat",
+   "min": 1,
+   "max": 6,
+   "step": 1,
+   "optional": true,
+   "uniforms": [
+    "p_o148327368947_repeat"
+   ],
+   "default": 3
+  },
+  {
+   "id": "rowOffset",
+   "group": "layout",
+   "label": "Row offset",
+   "kind": "float",
+   "node": "graph/Bricks",
+   "param": "row_offset",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "optional": true,
+   "uniforms": [
+    "p_o148327368947_row_offset"
+   ],
+   "default": 0.5
+  },
+  {
+   "id": "mortar",
+   "group": "layout",
+   "label": "Mortar width",
+   "kind": "float",
+   "node": "graph/Bricks",
+   "param": "mortar",
+   "min": 0,
+   "max": 0.3,
+   "step": 0.005,
+   "optional": true,
+   "uniforms": [
+    "p_o148327368947_mortar"
+   ],
+   "default": 0.05
+  },
+  {
+   "id": "bevel",
+   "group": "layout",
+   "label": "Bevel",
+   "kind": "float",
+   "node": "graph/Bricks",
+   "param": "bevel",
+   "min": 0.01,
+   "max": 0.5,
+   "step": 0.01,
+   "optional": true,
+   "uniforms": [
+    "p_o148327368947_bevel"
+   ],
+   "default": 0.2
+  },
+  {
+   "id": "round",
+   "group": "layout",
+   "label": "Corner rounding",
+   "kind": "float",
+   "node": "graph/Bricks",
+   "param": "round",
+   "min": 0,
+   "max": 0.5,
+   "step": 0.01,
+   "optional": true,
+   "uniforms": [
+    "p_o148327368947_round"
+   ],
+   "default": 0
+  },
+  {
+   "id": "brickColours",
+   "group": "colour",
+   "label": "Brick colours",
+   "kind": "gradientColours",
+   "node": "colorize_1",
+   "param": "gradient",
+   "uniforms": [
+    "p_o147673057505_gradient_col"
+   ],
+   "default": [
+    [
+     0.02,
+     0.2,
+     0.21
+    ],
+    [
+     0.06,
+     0.47,
+     0.46
+    ],
+    [
+     0.015,
+     0.18,
+     0.2
+    ],
+    [
+     0.11,
+     0.56,
+     0.53
+    ],
+    [
+     0.13,
+     0.25,
+     0.25
+    ],
+    [
+     0.06,
+     0.47,
+     0.46
+    ]
+   ],
+   "positions": [
+    0,
+    0.2,
+    0.345455,
+    0.545455,
+    0.745455,
+    1
+   ]
+  },
+  {
+   "id": "mortarColours",
+   "group": "colour",
+   "label": "Mortar colours",
+   "kind": "gradientColours",
+   "node": "colorize_0",
+   "param": "gradient",
+   "uniforms": [
+    "p_o146465097926_gradient_col"
+   ],
+   "default": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     1
+    ]
+   ],
+   "positions": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "hue",
+   "group": "colour",
+   "label": "Hue shift",
+   "kind": "float",
+   "node": "adjust_hsv_0",
+   "param": "hue",
+   "ptex": {
+    "node": "_2_2",
+    "param": "param1"
+   },
+   "min": -0.5,
+   "max": 0.5,
+   "step": 0.005,
+   "uniforms": [
+    "p_o148058933485_hue"
+   ],
+   "default": 0
+  },
+  {
+   "id": "saturation",
+   "group": "colour",
+   "label": "Saturation",
+   "kind": "float",
+   "node": "adjust_hsv_0",
+   "param": "saturation",
+   "ptex": {
+    "node": "_2_2",
+    "param": "param2"
+   },
+   "min": 0,
+   "max": 2,
+   "step": 0.01,
+   "uniforms": [
+    "p_o148058933485_saturation"
+   ],
+   "default": 1
+  },
+  {
+   "id": "value",
+   "group": "colour",
+   "label": "Brightness",
+   "kind": "float",
+   "node": "adjust_hsv_0",
+   "param": "value",
+   "ptex": {
+    "node": "_2_2",
+    "param": "param3"
+   },
+   "min": 0,
+   "max": 2,
+   "step": 0.01,
+   "uniforms": [
+    "p_o148058933485_value"
+   ],
+   "default": 1
+  },
+  {
+   "id": "variation",
+   "group": "colour",
+   "label": "Per-brick variation",
+   "kind": "float",
+   "node": "blend_1",
+   "param": "amount",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "uniforms": [
+    "p_o147958270181_amount"
+   ],
+   "default": 0.5
+  },
+  {
+   "id": "noiseScale",
+   "group": "surface",
+   "label": "Grain size",
+   "kind": "float",
+   "node": "Perlin",
+   "param": [
+    "scale_x",
+    "scale_y"
+   ],
+   "min": 1,
+   "max": 16,
+   "step": 1,
+   "uniforms": [
+    "p_o147975047399_scale_x",
+    "p_o147975047399_scale_y"
+   ],
+   "default": 4
+  },
+  {
+   "id": "persistence",
+   "group": "surface",
+   "label": "Grain detail",
+   "kind": "float",
+   "node": "Perlin",
+   "param": "persistence",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "uniforms": [
+    "p_o147975047399_persistence"
+   ],
+   "default": 0.85
+  },
+  {
+   "id": "warp",
+   "group": "surface",
+   "label": "Edge wear",
+   "kind": "float",
+   "node": "Warp",
+   "param": "amount",
+   "min": 0,
+   "max": 0.15,
+   "step": 0.002,
+   "uniforms": [
+    "p_o147991824614_amount"
+   ],
+   "default": 0.04
+  },
+  {
+   "id": "heightNoise",
+   "group": "surface",
+   "label": "Height noise",
+   "kind": "float",
+   "node": "blend_2",
+   "param": "amount",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "uniforms": [
+    "p_o146699978956_amount"
+   ],
+   "default": 0.551223
+  },
+  {
+   "id": "normalStrength",
+   "group": "surface",
+   "label": "Normal strength",
+   "kind": "float",
+   "node": "normal_map_2/edge_detect_1",
+   "param": "amount",
+   "ptex": {
+    "node": "normal_map_2",
+    "param": "param1"
+   },
+   "min": 0,
+   "max": 4,
+   "step": 0.01,
+   "uniforms": [
+    "p_o148931348736_amount"
+   ],
+   "default": 1.02
+  },
+  {
+   "id": "brickRoughness",
+   "group": "surface",
+   "label": "Brick roughness",
+   "kind": "gradientGrey",
+   "node": "colorize_4",
+   "param": "gradient",
+   "index": 1,
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "uniforms": [
+    "p_o146968414419_gradient_col"
+   ],
+   "default": 0.703125
+  },
+  {
+   "id": "mortarRoughness",
+   "group": "surface",
+   "label": "Mortar roughness",
+   "kind": "gradientGrey",
+   "node": "colorize_4",
+   "param": "gradient",
+   "index": 0,
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "uniforms": [
+    "p_o146968414419_gradient_col"
+   ],
+   "default": 1
+  },
+  {
+   "id": "aoDepth",
+   "group": "surface",
+   "label": "Occlusion (darkest)",
+   "kind": "gradientGrey",
+   "node": "colorize_3",
+   "param": "gradient",
+   "index": 0,
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "uniforms": [
+    "p_o147404622042_gradient_col"
+   ],
+   "default": 0.838542
+  },
+  {
+   "id": "metallic",
+   "group": "surface",
+   "label": "Metallic",
+   "kind": "colourGrey",
+   "node": "uniform_0",
+   "param": "color",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "uniforms": [
+    "p_o146951637201_color"
+   ],
+   "default": 0
+  },
+  {
+   "id": "brickSeed",
+   "group": "seeds",
+   "label": "Brick colour seed",
+   "kind": "seed",
+   "node": "graph/Bricks",
+   "optional": true,
+   "uniforms": [
+    "seed_o148327368947"
+   ],
+   "default": 79763,
+   "seedOffset": 53993
+  },
+  {
+   "id": "noiseSeed",
+   "group": "seeds",
+   "label": "Grain seed",
+   "kind": "seed",
+   "node": "Perlin",
+   "uniforms": [
+    "seed_o147975047399"
+   ],
+   "default": 58126,
+   "seedOffset": 0
+  }
+ ],
+ "unavailableControls": [
+  "voronoiScale",
+  "voronoiSeed"
+ ]
+}

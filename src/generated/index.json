@@ -1,0 +1,138 @@
+{
+ "material": "teal_bricks",
+ "materialMakerVersion": "1.8",
+ "target": "Web/WebGL2 Live",
+ "defaultVariant": "basket-weave",
+ "variants": [
+  {
+   "index": 0,
+   "id": "basket-weave",
+   "label": "Basket weave"
+  },
+  {
+   "index": 1,
+   "id": "herringbone",
+   "label": "Herringbone"
+  },
+  {
+   "index": 2,
+   "id": "running-bond",
+   "label": "Running bond"
+  },
+  {
+   "index": 3,
+   "id": "running-bond-2",
+   "label": "Running bond 2"
+  },
+  {
+   "index": 4,
+   "id": "spanish-bond",
+   "label": "Spanish bond"
+  },
+  {
+   "index": 5,
+   "id": "uneven",
+   "label": "Uneven stones"
+  }
+ ],
+ "groups": [
+  {
+   "id": "layout",
+   "label": "Layout"
+  },
+  {
+   "id": "colour",
+   "label": "Colour"
+  },
+  {
+   "id": "surface",
+   "label": "Surface"
+  },
+  {
+   "id": "seeds",
+   "label": "Randomness"
+  }
+ ],
+ "palettes": [
+  {
+   "id": "teal",
+   "label": "Teal (material_demo)",
+   "brickColours": [
+    "#053336",
+    "#0f7875",
+    "#042e33",
+    "#1c8f87",
+    "#214040",
+    "#0f7875"
+   ],
+   "mortarColours": [
+    "#000000",
+    "#ffffff"
+   ]
+  },
+  {
+   "id": "terracotta",
+   "label": "Terracotta (MM sample)",
+   "brickColours": [
+    "#4e0000",
+    "#9b2e00",
+    "#500000",
+    "#ab3300",
+    "#4f0f05",
+    "#9b2e00"
+   ],
+   "mortarColours": [
+    "#000000",
+    "#ffffff"
+   ]
+  },
+  {
+   "id": "moss",
+   "label": "Moss",
+   "brickColours": [
+    "#1f2d0e",
+    "#4c6a22",
+    "#1a280c",
+    "#68873a",
+    "#38402c",
+    "#4c6a22"
+   ],
+   "mortarColours": [
+    "#0b0b08",
+    "#e8e4d6"
+   ]
+  },
+  {
+   "id": "slate",
+   "label": "Slate",
+   "brickColours": [
+    "#1b2230",
+    "#3c4a63",
+    "#161c28",
+    "#55657f",
+    "#30343c",
+    "#3c4a63"
+   ],
+   "mortarColours": [
+    "#050505",
+    "#d9d9d9"
+   ]
+  },
+  {
+   "id": "sandstone",
+   "label": "Sandstone",
+   "brickColours": [
+    "#7a5a33",
+    "#c49a5e",
+    "#6e5030",
+    "#d8b47a",
+    "#8a7357",
+    "#c49a5e"
+   ],
+   "mortarColours": [
+    "#1a1610",
+    "#f4ecdc"
+   ]
+  }
+ ]
+}

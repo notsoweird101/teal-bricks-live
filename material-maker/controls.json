@@ -1,0 +1,62 @@
+{
+  "$comment": "Controls exposed by the app. 'node' is the Material Maker node path shown in the generated shader comments; 'ptex' is where the same value lives in teal_bricks.ptex (defaults to node/param). Every control maps to a uniform that Material Maker generated, so changing it never needs a re-export.",
+  "material": "teal_bricks",
+  "variants": {
+    "node": "graph",
+    "param": "param0",
+    "configNode": "graph/gen_parameters",
+    "default": 0,
+    "options": [
+      { "index": 0, "id": "basket-weave", "label": "Basket weave" },
+      { "index": 1, "id": "herringbone", "label": "Herringbone" },
+      { "index": 2, "id": "running-bond", "label": "Running bond" },
+      { "index": 3, "id": "running-bond-2", "label": "Running bond 2" },
+      { "index": 4, "id": "spanish-bond", "label": "Spanish bond" },
+      { "index": 5, "id": "uneven", "label": "Uneven stones" }
+    ]
+  },
+  "groups": [
+    { "id": "layout", "label": "Layout" },
+    { "id": "colour", "label": "Colour" },
+    { "id": "surface", "label": "Surface" },
+    { "id": "seeds", "label": "Randomness" }
+  ],
+  "controls": [
+    { "id": "rows", "group": "layout", "label": "Rows", "kind": "float", "node": "graph/Bricks", "param": "rows", "min": 1, "max": 16, "step": 1, "optional": true },
+    { "id": "columns", "group": "layout", "label": "Columns", "kind": "float", "node": "graph/Bricks", "param": "columns", "min": 1, "max": 16, "step": 1, "optional": true },
+    { "id": "repeat", "group": "layout", "label": "Repeat", "kind": "float", "node": "graph/Bricks", "param": "repeat", "min": 1, "max": 6, "step": 1, "optional": true },
+    { "id": "rowOffset", "group": "layout", "label": "Row offset", "kind": "float", "node": "graph/Bricks", "param": "row_offset", "min": 0, "max": 1, "step": 0.01, "optional": true },
+    { "id": "mortar", "group": "layout", "label": "Mortar width", "kind": "float", "node": "graph/Bricks", "param": "mortar", "min": 0, "max": 0.3, "step": 0.005, "optional": true },
+    { "id": "bevel", "group": "layout", "label": "Bevel", "kind": "float", "node": "graph/Bricks", "param": "bevel", "min": 0.01, "max": 0.5, "step": 0.01, "optional": true },
+    { "id": "round", "group": "layout", "label": "Corner rounding", "kind": "float", "node": "graph/Bricks", "param": "round", "min": 0, "max": 0.5, "step": 0.01, "optional": true },
+    { "id": "voronoiScale", "group": "layout", "label": "Stone count", "kind": "float", "node": "graph/voronoi_0", "param": ["scale_x", "scale_y"], "min": 2, "max": 24, "step": 1, "optional": true },
+
+    { "id": "brickColours", "group": "colour", "label": "Brick colours", "kind": "gradientColours", "node": "colorize_1", "param": "gradient" },
+    { "id": "mortarColours", "group": "colour", "label": "Mortar colours", "kind": "gradientColours", "node": "colorize_0", "param": "gradient" },
+    { "id": "hue", "group": "colour", "label": "Hue shift", "kind": "float", "node": "adjust_hsv_0", "param": "hue", "ptex": { "node": "_2_2", "param": "param1" }, "min": -0.5, "max": 0.5, "step": 0.005 },
+    { "id": "saturation", "group": "colour", "label": "Saturation", "kind": "float", "node": "adjust_hsv_0", "param": "saturation", "ptex": { "node": "_2_2", "param": "param2" }, "min": 0, "max": 2, "step": 0.01 },
+    { "id": "value", "group": "colour", "label": "Brightness", "kind": "float", "node": "adjust_hsv_0", "param": "value", "ptex": { "node": "_2_2", "param": "param3" }, "min": 0, "max": 2, "step": 0.01 },
+    { "id": "variation", "group": "colour", "label": "Per-brick variation", "kind": "float", "node": "blend_1", "param": "amount", "min": 0, "max": 1, "step": 0.01 },
+
+    { "id": "noiseScale", "group": "surface", "label": "Grain size", "kind": "float", "node": "Perlin", "param": ["scale_x", "scale_y"], "min": 1, "max": 16, "step": 1 },
+    { "id": "persistence", "group": "surface", "label": "Grain detail", "kind": "float", "node": "Perlin", "param": "persistence", "min": 0, "max": 1, "step": 0.01 },
+    { "id": "warp", "group": "surface", "label": "Edge wear", "kind": "float", "node": "Warp", "param": "amount", "min": 0, "max": 0.15, "step": 0.002 },
+    { "id": "heightNoise", "group": "surface", "label": "Height noise", "kind": "float", "node": "blend_2", "param": "amount", "min": 0, "max": 1, "step": 0.01 },
+    { "id": "normalStrength", "group": "surface", "label": "Normal strength", "kind": "float", "node": "normal_map_2/edge_detect_1", "param": "amount", "ptex": { "node": "normal_map_2", "param": "param1" }, "min": 0, "max": 4, "step": 0.01 },
+    { "id": "brickRoughness", "group": "surface", "label": "Brick roughness", "kind": "gradientGrey", "node": "colorize_4", "param": "gradient", "index": 1, "min": 0, "max": 1, "step": 0.01 },
+    { "id": "mortarRoughness", "group": "surface", "label": "Mortar roughness", "kind": "gradientGrey", "node": "colorize_4", "param": "gradient", "index": 0, "min": 0, "max": 1, "step": 0.01 },
+    { "id": "aoDepth", "group": "surface", "label": "Occlusion (darkest)", "kind": "gradientGrey", "node": "colorize_3", "param": "gradient", "index": 0, "min": 0, "max": 1, "step": 0.01 },
+    { "id": "metallic", "group": "surface", "label": "Metallic", "kind": "colourGrey", "node": "uniform_0", "param": "color", "min": 0, "max": 1, "step": 0.01 },
+
+    { "id": "brickSeed", "group": "seeds", "label": "Brick colour seed", "kind": "seed", "node": "graph/Bricks", "optional": true },
+    { "id": "noiseSeed", "group": "seeds", "label": "Grain seed", "kind": "seed", "node": "Perlin" },
+    { "id": "voronoiSeed", "group": "seeds", "label": "Stone seed", "kind": "seed", "node": "graph/voronoi_0", "optional": true }
+  ],
+  "palettes": [
+    { "id": "teal", "label": "Teal (material_demo)", "brickColours": ["#053336", "#0f7875", "#042e33", "#1c8f87", "#214040", "#0f7875"], "mortarColours": ["#000000", "#ffffff"] },
+    { "id": "terracotta", "label": "Terracotta (MM sample)", "brickColours": ["#4e0000", "#9b2e00", "#500000", "#ab3300", "#4f0f05", "#9b2e00"], "mortarColours": ["#000000", "#ffffff"] },
+    { "id": "moss", "label": "Moss", "brickColours": ["#1f2d0e", "#4c6a22", "#1a280c", "#68873a", "#38402c", "#4c6a22"], "mortarColours": ["#0b0b08", "#e8e4d6"] },
+    { "id": "slate", "label": "Slate", "brickColours": ["#1b2230", "#3c4a63", "#161c28", "#55657f", "#30343c", "#3c4a63"], "mortarColours": ["#050505", "#d9d9d9"] },
+    { "id": "sandstone", "label": "Sandstone", "brickColours": ["#7a5a33", "#c49a5e", "#6e5030", "#d8b47a", "#8a7357", "#c49a5e"], "mortarColours": ["#1a1610", "#f4ecdc"] }
+  ]
+}

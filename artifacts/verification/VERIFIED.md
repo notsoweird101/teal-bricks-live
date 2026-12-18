@@ -42,6 +42,14 @@ Sheet: [`docs/parity.png`](../../docs/parity.png). Numbers: [`parity/parity.json
   - **Save to .ptex**: wrote the mortar value, then Material Maker re-exported and the page hot-swapped
 - Blender 5.3.1 (headless): `load_in_blender.py` from a browser ZIP built the material with 6 image textures (colour spaces correct, 16-bit data maps loaded as float), 10 links and displacement, and assigned it to the default cube without warnings.
 
+## Public GitHub Pages site
+
+- GitHub Actions ran `npm ci`, `npm test` and `npm run build`, then deployed with `actions/deploy-pages`. Both runs succeeded.
+- `TBL_URL=https://notsoweird101.github.io/teal-bricks-live/ npm run test:e2e`: **14 / 14** passed on the live site (Chromium + WebKit) against commit `bfbcf74`.
+  The live page serves the same bundle as the local build (`index-BfGRiuFk.js`).
+- The first live run caught a real race in WebKit: a download started before the next animation frame used the previous slider value.
+  The export path now applies the latest values first. The fix is pushed and re-tested.
+
 ## Performance (loaded host)
 
 - Full 1024² bake of all four map passes: about 40–100 ms measured with a GPU sync. Slider drags bake at 512², and the view renders at about 60 fps between bakes.

@@ -257,6 +257,8 @@ function download(data: Blob, filename: string) {
 // ---------------------------------------------------------------------------
 async function browserZip(size: number): Promise<Uint8Array> {
   if (!state.bundle) throw new Error('No shader');
+  // Use the latest values even if the next animation frame has not run yet.
+  baker.setValues(state.values);
   const maps = await baker.exportMaps(size);
   return buildBlenderZip({
     name: index.material,
@@ -459,6 +461,7 @@ window.__tbl = {
   ready,
   state: () => ({ variant: state.variant, values: state.values, source: state.bundle?.source, bakeMs: baker.lastBakeMs, size: baker.size }),
   async mean(size = 64) {
+    baker.setValues(state.values);
     const m = await baker.exportMaps(size);
     const n = size * size;
     const acc = { albedo: [0, 0, 0], normal: [0, 0, 0], roughness: 0, ao: 0, height: 0, metallic: 0 };
@@ -480,7 +483,7 @@ window.__tbl = {
     markDirty(false);
   },
   selectVariant,
-  debugMaps: (size: number) => baker.exportMaps(size),
+
   async zipBase64(size: number) {
     const zip = await browserZip(size);
     let s = '';
